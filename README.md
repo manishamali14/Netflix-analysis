@@ -6,7 +6,7 @@ In this project I worked with a Netflix dataset to understand what kind of conte
 
 ## Dataset
 
-I used the [Netflix dataset on Kaggle](https://www.kaggle.com/datasets/manishamali/netflix-data-analysis) (`netflix_titles.csv`). It has 8,807 titles and 12 columns like type, title, director, cast, country, date added, release year, rating, duration and genre. The data only goes up to September 2021.
+I used the [Netflix Movies and TV Shows dataset on Kaggle](https://www.kaggle.com/shivamb/netflix-shows) (`netflix_titles.csv`). It has 8,807 titles and 12 columns like type, title, director, cast, country, date added, release year, rating, duration and genre. The data only goes up to September 2021.
 
 ## Requirements
 
@@ -55,11 +55,9 @@ After cleaning I looked at movies vs TV shows, titles added each year, content r
 ## Recommendations
 
 **For the project**
-* Use a newer version of the dataset to see what happened after 2021
-* Fill in the missing directors and countries using another source like IMDb instead of just writing "Not Specified"
-* Look at countries and directors in more detail, like which countries make the most content
-* Try some text analysis on the descriptions to find common themes
-* Make the charts interactive with Plotly
+* Use newer data to see what changed after 2021
+* Fill missing directors and countries using IMDb
+* Look deeper into countries and directors
 
 **For Netflix**
 * I think Netflix could add more kids and family content because it is only a small part of the library right now.
@@ -80,3 +78,8 @@ To run it on your own computer, download `netflix_titles.csv` from the Kaggle li
 ```python
 df = pd.read_csv("netflix_titles.csv")
 ```
+
+## Author
+
+Manisha Mali  
+[www.linkedin.com/in/manisha-mali-970b44129](https://www.linkedin.com/in/manisha-mali-970b44129)
